@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClearKYC (合規易) | Intelligent Compliance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600;700&family=JetBrains+Mono:wght@400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/wizard_v28.css?v=28.1">
+    <link rel="stylesheet" href="assets/css/auth_v28.css?v=28.1">
+    <link rel="stylesheet" href="assets/css/demo.css">
+    
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#050505">
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(reg => console.log('Service Worker registered', reg))
+                    .catch(err => console.error('Service Worker registration failed', err));
+            });
+        }
+    </script>
+</head>
+
+<body oncontextmenu="return false;">
+
+    <div id="landingPage" class="landing-container">
+
+        <header class="landing-header">
+            <div class="container">
+                <div class="nav-left">
+                    <div class="brand" onclick="window.location.href='index.html'; window.scrollTo(0,0);"
+                        style="cursor: pointer;">
+                        <img src="assets/images/KYC Logo C.png" alt="ClearKYC Logo" class="brand-logo-img">
+                    </div>
+
+                </div>
+                <nav class="landing-nav">
+                    <a href="#features">Solutions</a>
+                    <a href="#security">Security</a>
+                    <a href="#pricing">Pricing</a>
+                </nav>
+                <div class="landing-auth">
+                    <button class="btn-cta glow-effect" onclick="showLoginModal()">Sign In / Get Started</button>
+                </div>
+        </header>
+
+        <section class="hero-section">
+            <div class="hero-bg">
+                <div class="grid-overlay"></div>
+                <div class="orb orb-1"></div>
+            </div>
+            <div class="container hero-content">
+                <!-- Badge -->
+                <div class="hero-badge">Pre-Submission Intelligence for Banks</div>
+
+                <!-- Main Title -->
+                <h1 class="hero-title-new">
+                    The Easiest Way to Get Your KYC<br>
+                    <span class="highlight-gold">Right the First Time</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="hero-subtitle">AI-Powered KYC Pre-Assessment for Professionals</p>
+
+                <!-- Hero Feature List -->
+                <ul class="hero-feature-list">
+                    <li><span class="hfl-emoji">📋</span> Auto-Generate KYC Reports</li>
+                    <li><span class="hfl-emoji">🎯</span> Predict Success Rate</li>
+                    <li><span class="hfl-emoji">⚡</span> Kill Switch for High-Risk</li>
+                </ul>
+
+                <!-- CTA Buttons -->
+                <div class="hero-actions-new">
+                    <button class="btn-trial" onclick="showLoginModal()">Free Trial</button>
+                    <button class="btn-learn" onclick="document.getElementById('about').scrollIntoView()">Learn More</button>
+                </div>
+
+                <!-- Stats Section -->
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Accuracy</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">80%</div>
+                        <div class="stat-label">Time Saved</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Success Cases</div>
+                    </div>
+                </div>
+
+                <!-- Secondary Description -->
+                <p class="hero-desc-secondary">Powered by Advanced AI: Real-time PEP/Sanctions Screening · Document
+                    Intelligence · Predictive Risk Analytics</p>
+            </div>
+        </section>
+
+
+        <div class="logo-marquee">
+            <p class="marquee-title">Trusted Compliance Partner of Global Leading Banks</p>
+            <div class="marquee-track">
+                <div class="slide">
+                    <!-- Using actual logo files -->
+                    <img src="assets/images/Logo/hsbc-logo-2018-.svg" alt="HSBC" class="bank-logo">
+                    <img src="assets/images/Logo/citi-2.svg" alt="Citi" class="bank-logo">
+                    <img src="assets/images/Logo/goldman-sachs-1.svg" alt="Goldman Sachs" class="bank-logo">
+                    <img src="assets/images/Logo/morgan-stanley-new.svg" alt="Morgan Stanley" class="bank-logo">
+                    <img src="assets/images/Logo/development-bank-of-singapore.svg" alt="DBS" class="bank-logo">
+                    <img src="assets/images/Logo/bnp-paribas-1.svg" alt="BNP Paribas" class="bank-logo">
+                    <img src="assets/images/Logo/barclays-logo-1.svg" alt="Barclays" class="bank-logo">
+                    <img src="assets/images/Logo/santander1.svg" alt="Santander" class="bank-logo">
+                    <img src="assets/images/Logo/credit-suisse-1.svg" alt="Credit Suisse" class="bank-logo">
+                    <img src="assets/images/Logo/bank-of-america.svg" alt="Bank of America" class="bank-logo">
+                    <img src="assets/images/Logo/deutsche-bank-logo-without-wordmark.svg" alt="Deutsche Bank"
+                        class="bank-logo">
+                    <img src="assets/images/Logo/pictet-funds.svg" alt="Pictet" class="bank-logo">
+                    <img src="assets/images/Logo/hang-seng-bank.svg" alt="Hang Seng Bank" class="bank-logo">
+                    <img src="assets/images/Logo/china-merchants-bank.svg" alt="China Merchants Bank" class="bank-logo">
+                    <img src="assets/images/Logo/china-construction-bank.svg" alt="China Construction Bank" class="bank-logo">
+                    <img src="assets/images/Logo/bank-of-communications.svg" alt="Bank of Communications" class="bank-logo">
+
+                    <!-- Repeat for seamless scroll -->
+                    <img src="assets/images/Logo/hsbc-logo-2018-.svg" alt="HSBC" class="bank-logo">
+                    <img src="assets/images/Logo/citi-2.svg" alt="Citi" class="bank-logo">
+                    <img src="assets/images/Logo/goldman-sachs-1.svg" alt="Goldman Sachs" class="bank-logo">
+                    <img src="assets/images/Logo/morgan-stanley-new.svg" alt="Morgan Stanley" class="bank-logo">
+                    <img src="assets/images/Logo/development-bank-of-singapore.svg" alt="DBS" class="bank-logo">
+                    <img src="assets/images/Logo/bnp-paribas-1.svg" alt="BNP Paribas" class="bank-logo">
+                    <img src="assets/images/Logo/barclays-logo-1.svg" alt="Barclays" class="bank-logo">
+                    <img src="assets/images/Logo/santander1.svg" alt="Santander" class="bank-logo">
+                    <img src="assets/images/Logo/credit-suisse-1.svg" alt="Credit Suisse" class="bank-logo">
+                    <img src="assets/images/Logo/bank-of-america.svg" alt="Bank of America" class="bank-logo">
+                    <img src="assets/images/Logo/deutsche-bank-logo-without-wordmark.svg" alt="Deutsche Bank"
+                        class="bank-logo">
+                    <img src="assets/images/Logo/pictet-funds.svg" alt="Pictet" class="bank-logo">
+                    <img src="assets/images/Logo/hang-seng-bank.svg" alt="Hang Seng Bank" class="bank-logo">
+                    <img src="assets/images/Logo/china-merchants-bank.svg" alt="China Merchants Bank" class="bank-logo">
+                    <img src="assets/images/Logo/china-construction-bank.svg" alt="China Construction Bank" class="bank-logo">
+                    <img src="assets/images/Logo/bank-of-communications.svg" alt="Bank of Communications" class="bank-logo">
+                </div>
+            </div>
+        </div>
+
+        <section id="features" class="features-section">
+            <div class="container">
+                <h2>Core Capabilities</h2>
+                <div class="feature-grid">
+                    <div class="feat-card">
+                        <div class="feat-icon">📝</div>
+                        <h3>A. KYC Readiness & Corroboration Report</h3>
+                        <p>Empower your application with a bank-standard KYC profile. This module generates a comprehensive readiness report and provides intelligent corroboration suggestions, identifying exactly which documents and evidence you need to gather to satisfy compliance requirements and ensure a seamless, "right-first-time" submission process.</p>
+                    </div>
+                    <div class="feat-card">
+                        <div class="feat-icon">⚖️</div>
+                        <h3>B. Pre-Screening & Document Integrity Check</h3>
+                        <p>Mitigate risk before submission with our automated screening tool. It performs global name searches and assigns a preliminary risk rating (Low to Suspend) to help you anticipate bank concerns. The system also flags document inconsistencies, allowing you to rectify errors and perfect your application before it reaches the bank.</p>
+                    </div>
+                    <div class="feat-card">
+                        <div class="feat-icon">🧠</div>
+                        <h3>C. AI-Powered Source of Wealth (SOW) Analysis</h3>
+                        <p>Simplify the most complex part of onboarding with AI-driven financial mapping. This feature analyzes your financial history to generate a structured net worth estimation table and a professional SOW report. It presents your wealth profile with the clarity and precision required to meet stringent institutional standards.</p>
+                    </div>
+                    <div class="feat-card">
+                        <div class="feat-icon">🔥</div>
+                        <h3>D. Bank Feedback & Re-Analysis Assistant</h3>
+                        <p>Turn obstacles into approvals by decoding bank responses. If the bank provides feedback or requests further clarification, this module re-analyzes their requirements to pinpoint the exact concerns. It guides you in providing the precise information needed to resolve queries and accelerate your account processing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- "Experience the Impact" Section (Redesigned) -->
+        <section class="impact-section">
+            <div class="container">
+                <div class="impact-wrapper">
+                    <!-- Visual Side (Left) -->
+                    <div class="impact-visual">
+                        <div class="impact-image-container">
+                            <!-- Using a placeholder for the "Person" visual from reference, styled with CSS gradient/overlay -->
+                            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&q=80&w=1000"
+                                alt="Professional AI Assistant">
+                        </div>
+                    </div>
+
+                    <!-- Content Side (Right) -->
+                    <div class="impact-content">
+                        <h2 class="impact-title">Experience the Impact:<br>Unlock the Power of <span
+                                class="highlight-gold">AI Pre-Assessment</span></h2>
+
+                        <ul class="impact-list">
+                            <li class="impact-item">
+                                <i class="fas fa-star impact-icon"></i>
+                                <span><strong>Kill Switch Technology:</strong> Instantly detect highly toxic risks
+                                    (Sanctions, Crime) and save submission quotas.</span>
+                            </li>
+                            <li class="impact-item">
+                                <i class="fas fa-star impact-icon"></i>
+                                <span><strong>Pre-Submission Intelligence:</strong> Know your approval probability (%)
+                                    before the bank even seeing the file.</span>
+                            </li>
+                            <li class="impact-item">
+                                <i class="fas fa-star impact-icon"></i>
+                                <span><strong>Logic Audit Engine:</strong> AI cross-checks wealth logic (SOW) against
+                                    supporting documents to find gaps.</span>
+                            </li>
+                            <li class="impact-item">
+                                <i class="fas fa-star impact-icon"></i>
+                                <span><strong>Bank-Grade Security:</strong> Enterprise-level encryption (TLS 1.3) and
+                                    ISO 27001 standard compliance.</span>
+                            </li>
+                            <li class="impact-item">
+                                <i class="fas fa-star impact-icon"></i>
+                                <span><strong>Cloud-Native Scalability:</strong> Handle unlimited volume of cases with
+                                    99.9% uptime.</span>
+                            </li>
+                        </ul>
+
+                        <a href="contact.html" class="btn-impact">Get in Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ===================== ABOUT US & SECURITY ===================== -->
+        <section id="about" class="about-security-section">
+            <div class="container">
+
+                <!-- ── ABOUT US ── -->
+                <div class="about-block">
+                    <div class="section-eyebrow">Who We Are</div>
+                    <h2 class="about-title">About <span class="highlight-gold">ClearKYC</span></h2>
+                    <div class="about-body">
+                        <p>Our platform is a specialized KYC Pre-Screening and Corroboration engine designed for high-stakes professional environments. We bridge the gap between raw client data and formal compliance approval by providing accountants, lawyers, and wealth managers with an automated first line of defense.</p>
+                        <p>The system focuses on two critical pillars: transforming fragmented information into a structured Readiness &amp; Corroboration Report—featuring AI-driven qualitative scoring for 'Source of Wealth'—and executing a rigorous Document Integrity Check to catch discrepancies before they reach a committee. By replacing manual input with intelligent algorithms, we ensure every file is consistent, authenticated, and ready for any regulatory or banking submission.</p>
+                    </div>
+                </div>
+
+                <!-- ── DIVIDER ── -->
+                <div class="about-divider"></div>
+
+                <!-- ── SECURITY ── -->
+                <div id="security" class="security-block">
+                    <div class="section-eyebrow">Infrastructure</div>
+                    <h2 class="about-title">Enterprise-Grade <span class="highlight-gold">Security</span></h2>
+                    <p class="security-sub">Built from the ground up on a zero-trust architecture, every layer of ClearKYC is hardened to institutional standards.</p>
+
+                    <div class="security-grid">
+                        <div class="sec-card">
+                            <div class="sec-icon">🔒</div>
+                            <h4>TLS 1.3 Encryption</h4>
+                            <p>All data in transit is secured with the latest transport layer protocol, preventing interception at every hop.</p>
+                        </div>
+                        <div class="sec-card">
+                            <div class="sec-icon">🛡️</div>
+                            <h4>ISO 27001 Certified</h4>
+                            <p>Our information security management system meets the most rigorous international standards for data protection.</p>
+                        </div>
+                        <div class="sec-card">
+                            <div class="sec-icon">🏛️</div>
+                            <h4>Zero-Trust Architecture</h4>
+                            <p>Every access request is authenticated, authorized, and continuously validated—no implicit trust is ever granted.</p>
+                        </div>
+                        <div class="sec-card">
+                            <div class="sec-icon">☁️</div>
+                            <h4>99.9% Uptime SLA</h4>
+                            <p>Cloud-native deployment across redundant availability zones ensures your workflow is never interrupted.</p>
+                        </div>
+                    </div>
+
+                    <!-- Trust badges row -->
+                    <div class="trust-badges">
+                        <div class="trust-badge">🔐 AES-256 at Rest</div>
+                        <div class="trust-badge">✅ SOC 2 Type II</div>
+                        <div class="trust-badge">🌐 GDPR Compliant</div>
+                        <div class="trust-badge">🏦 Bank-Grade Infra</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <h2>Flexible Pricing</h2>
+                <div class="pricing-grid">
+
+                    <!-- Module A -->
+                    <div class="price-card" id="planA" onclick="selectLandingPlan('A')">
+                        <div class="pc-head">
+                            <span class="pc-tag">STARTER</span>
+                            <h3>Module A</h3>
+                            <div class="pc-cost">USD 29.9</div>
+                            <span class="pc-sub">KYC Readiness &amp; Corroboration Report</span>
+                        </div>
+                        <p class="pc-desc">Empower your applications with a professional-grade KYC profile. This module generates a comprehensive readiness report and provides intelligent corroboration suggestions, identifying exactly which documents and evidence are needed to satisfy regulatory requirements.</p>
+                        <button class="btn-price">Select Plan</button>
+                    </div>
+
+                    <!-- Module B -->
+                    <div class="price-card featured" id="planB" onclick="selectLandingPlan('B')">
+                        <div class="pc-head">
+                            <span class="pc-tag gold">POPULAR</span>
+                            <h3>Module B</h3>
+                            <div class="pc-cost">USD 39.9</div>
+                            <span class="pc-sub">Pre-Screening &amp; Document Integrity Check</span>
+                        </div>
+                        <p class="pc-desc">Mitigate risk before formal submission with our automated screening tool. Performs global name searches and assigns a preliminary risk rating. Flags document inconsistencies to rectify errors before reaching the final reviewer.</p>
+                        <button class="btn-price">Select Plan</button>
+                    </div>
+
+                    <!-- Module C -->
+                    <div class="price-card" id="planC">
+                        <div class="pc-head">
+                            <span class="pc-tag">ADVANCED</span>
+                            <h3>Module C</h3>
+                            <div class="pc-cost pc-coming-soon">Coming Soon</div>
+                            <span class="pc-sub">AI-Powered Source of Wealth (SOW) Analysis</span>
+                        </div>
+                        <p class="pc-desc">Simplify onboarding with AI-driven financial mapping. Generates a structured net worth table and professional SOW report.</p>
+                        <button class="btn-price" disabled>Coming Soon</button>
+                    </div>
+
+                    <!-- Module D -->
+                    <div class="price-card" id="planD">
+                        <div class="pc-head">
+                            <span class="pc-tag red">EXPERT</span>
+                            <h3>Module D</h3>
+                            <div class="pc-cost pc-coming-soon">Coming Soon</div>
+                            <span class="pc-sub">Feedback &amp; Re-Analysis Assistant</span>
+                        </div>
+                        <p class="pc-desc">Turn obstacles into approvals by decoding reviewer feedback. Pinpoint exact concerns and provide precise information to resolve queries.</p>
+                        <button class="btn-price" disabled>Coming Soon</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+
+                    <!-- Brand -->
+                    <div class="footer-col brand-col">
+                        <strong>ClearKYC</strong>
+                        <p>The future of onboarding.</p>
+                    </div>
+
+                    <!-- Solutions -->
+                    <div class="footer-col">
+                        <h4>Solutions</h4>
+                        <a href="#features">A: KYC Readiness &amp; Corroboration Report</a>
+                        <a href="#features">B: Pre-Screening &amp; Document Integrity Check</a>
+                        <a href="#features" class="footer-link-muted">C: AI-Powered Source of Wealth (Coming Soon)</a>
+                        <a href="#features" class="footer-link-muted">D: Feedback &amp; Re-Analysis (Coming Soon)</a>
+                    </div>
+
+                    <!-- Company -->
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#about">About Us</a>
+                        <a href="contact.html">Contact Us</a>
+                    </div>
+
+                    <!-- Legal -->
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms &amp; Conditions</a>
+                        <a href="#security">Security</a>
+                    </div>
+
+                </div>
+                <div class="footer-bottom">&copy; 2026 ClearKYC. <span>All rights reserved.</span></div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- V28 AUTH MODAL (LOVART STYLE) -->
+    <div id="loginOverlay" class="auth-v28-overlay hidden">
+        <div class="auth-v28-card">
+            <button class="auth-v28-close" onclick="hideLoginModal()">×</button>
+
+            <div class="auth-v28-brand">
+                <img src="assets/images/KYC Logo C.png" alt="ClearKYC Logo" class="brand-logo-img-large">
+            </div>
+            <div class="auth-v28-subtitle">Log in or Sign up to Continue</div>
+
+            <div class="auth-social-stack">
+                <button class="btn-social-v28" onclick="performSocialLogin('google')">
+                    <img src="https://www.svgrepo.com/show/475656/google-color.svg" width="20" alt="G">
+                    Continue with Google
+                </button>
+                <button class="btn-social-v28" onclick="performSocialLogin('facebook')">
+                    <img src="https://www.svgrepo.com/show/475647/facebook-color.svg" width="20" alt="F">
+                    Continue with Facebook
+                </button>
+            </div>
+
+            <div class="auth-divider-v28"><span>OR</span></div>
+
+            <div id="authEmailView">
+                <div class="auth-input-group">
+                    <input type="email" class="auth-input-v28" placeholder="Email Address" id="authEmail"
+                        value="demo@privatebank.com">
+                </div>
+
+                <!-- Verifying Widget -->
+                <div class="verify-widget" id="verifyWidget">
+                    <div class="verify-loading">
+                        <div class="verify-dots">
+                            <div class="v-dot"></div>
+                            <div class="v-dot"></div>
+                        </div>
+                        Verifying...
+                    </div>
+                    <div class="verify-brand">
+                        <span>Protected by</span>
+                        <strong style="color:#F38020">CLOUDFLARE</strong>
+                    </div>
+                </div>
+
+                <button class="btn-submit-v28 action-btn" onclick="performLogin()">Continue with Email</button>
+            </div>
+
+            <div class="auth-footer-v28">
+                By continuing you agree to the <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a>.
+            </div>
+        </div>
+    </div>
+
+    <div id="paymentModal" class="overlay hidden">
+        <div class="payment-box glass-panel">
+            <span class="close-btn" onclick="closePayment()">×</span>
+            <div class="pay-header">
+                <h3>Secure Checkout</h3>
+                <div class="pay-icons"><span>VISA</span><span>MC</span><span>AMEX</span></div>
+            </div>
+            <div class="pay-summary">
+                <div class="pay-row"><span>Plan:</span> <strong id="payPlanName">Module B</strong></div>
+                <div class="pay-row"><span>Total:</span> <strong id="payAmount" class="gold-text">USD 599</strong></div>
+            </div>
+            <form class="pay-form" onsubmit="event.preventDefault(); processPayment();">
+                <div class="input-group"><label>Cardholder</label><input type="text" placeholder="NAME"></div>
+                <div class="input-group"><label>Number</label><input type="text" placeholder="0000 0000 0000 0000">
+                </div>
+                <div class="form-row">
+                    <div class="input-group"><label>Expiry</label><input type="text" placeholder="MM/YY"></div>
+                    <div class="input-group"><label>CVC</label><input type="text" placeholder="123"></div>
+                </div>
+                <button class="action-btn pay-btn">CONFIRM PAYMENT</button>
+            </form>
+        </div>
+    </div>
+
+
+
+
+
+    <div id="mainApp" class="app-container hidden">
+        <nav class="app-navbar">
+            <div class="container">
+                <div class="nav-left">
+                    <div class="brand" onclick="goHome()" style="gap: 10px;">
+                        <img src="assets/images/KYC Logo C.png" alt="ClearKYC Logo" class="brand-logo-img"> <span style="margin-left: 10px; font-weight: bold; letter-spacing: 1px;">DASHBOARD</span>
+                    </div>
+                </div>
+                <div class="nav-right">
+
+
+                    <div class="user-profile-container">
+                        <div class="user-pill" onclick="toggleProfileMenu()">
+                            <div class="avatar" id="userAvatarBtn">DE</div>
+                        </div>
+
+                        <!-- Google Style Dropdown -->
+                        <div class="user-dropdown hidden" id="userDropdown">
+                            <div class="ud-header">
+                                <div class="ud-avatar-large">DE</div>
+                                <div class="ud-info">
+                                    <div class="ud-name">Demo</div>
+                                    <div class="ud-email">demo@privatebank.com</div>
+                                </div>
+                            </div>
+                            <div class="ud-body">
+                                <a href="#" class="ud-item"><span class="ud-icon">🔑</span> Passwords and autofill</a>
+                                <a href="#" class="ud-item"><span class="ud-icon">⚙️</span> Manage your Account</a>
+                                <a href="#" class="ud-item"><span class="ud-icon">🖊️</span> Customize profile</a>
+                            </div>
+                            <div class="ud-footer">
+                                <a href="#" class="ud-item" onclick="location.reload()"><span class="ud-icon">🚪</span>
+                                    Sign out</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <section class="wizard-section">
+            <div class="container">
+                <div class="wizard-progress">
+                    <div class="step-item active" id="p-step1">1. Setup</div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="p-step2">2. Modules</div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="p-step3">3. Profile</div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="p-step4">4. Docs</div>
+                    <div class="step-line"></div>
+                    <div class="step-item" id="p-step5">5. Result</div>
+                </div>
+
+                <div class="glass-panel wizard-panel"
+                    style="padding: 40px; border: 1px solid #333; background: #0a0a0a;">
+                    <!-- Step 1: Setup (formerly Step 0) -->
+                    <div id="step1" class="wizard-step active">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 10px; color: #fff;">Step 1: Case Initialization
+                        </h3>
+                        <p class="step-sub" style="margin-bottom: 40px; color: #888;">Select the target bank type to
+                            calibrate the AI model.</p>
+
+                        <div class="form-group" style="margin-bottom: 30px;"><label
+                                style="font-size: 0.95rem; color: #ccc; margin-bottom: 15px; display: block;">Client
+                                Entity Type</label>
+                            <div class="radio-group">
+                                <label class="radio-card selected" onclick="selectClientType('personal', this)">
+                                    <input type="radio" name="ctype" checked> <span>Personal</span>
+                                </label>
+                                <label class="radio-card" onclick="selectClientType('corporate', this)">
+                                    <input type="radio" name="ctype"> <span>Corporate</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="display: none;"><label
+                                style="font-size: 0.95rem; color: #ccc; margin-bottom: 15px; display: block;">Target
+                                Bank Category</label>
+                            <div class="bank-type-grid">
+                                <div class="bank-card" onclick="selectBank('retail', this)">
+                                    <div class="bc-icon">🏧</div>
+                                    <div class="bc-name">Retail Bank</div>
+                                    <div class="bc-desc">Focus: Identity & Basic Income</div>
+                                </div>
+                                <div class="bank-card" onclick="selectBank('corporate', this)">
+                                    <div class="bc-icon">🏢</div>
+                                    <div class="bc-name">Corporate Bank</div>
+                                    <div class="bc-desc">Focus: Business Ops & Counterparties</div>
+                                </div>
+                                <div class="bank-card" onclick="selectBank('invest', this)">
+                                    <div class="bc-icon">📈</div>
+                                    <div class="bc-name">Investment Bank</div>
+                                    <div class="bc-desc">Focus: Asset Liquidity & PI Status</div>
+                                </div>
+                                <div class="bank-card selected" onclick="selectBank('private', this)">
+                                    <div class="bc-icon">🏛️</div>
+                                    <div class="bc-name">Private Bank</div>
+                                    <div class="bc-desc">Focus: Source of Wealth & First Pot of Gold</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="wizard-actions right"><button class="action-btn" onclick="goToStep(2)"
+                                style="padding: 12px 40px; font-size: 1rem;">Next: Select
+                                Services</button></div>
+                    </div>
+
+                    <!-- Step 2: Select Services (formerly Step 1) -->
+                    <div id="step2" class="wizard-step hidden">
+                        <h3 style="font-size: 1.8rem; margin-bottom: 10px; color: #fff;">Step 2: Select Intelligence
+                            Modules</h3>
+                        <p class="step-sub" style="margin-bottom: 40px; color: #888;">Choose modules based on your
+                            compliance needs.</p>
+
+                        <div class="module-grid"
+                            style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;">
+                            <!-- Module A -->
+                            <div class="module-card selected" onclick="toggleModule('A', this)"
+                                style="background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%); border: 1px solid #D4AF37; padding: 30px 20px; border-radius: 12px; text-align: center; cursor: pointer; transition: all 0.3s; position: relative; box-shadow: 0 0 30px rgba(212, 175, 55, 0.15);">
+                                <div style="position: absolute; top: 15px; left: 15px;">
+                                    <input type="checkbox" id="modA" checked
+                                        style="accent-color: #D4AF37; transform: scale(1.2);">
+                                </div>
+                                <div class="feat-icon" style="font-size: 3rem; margin-bottom: 20px;">📝</div>
+                                <h3 style="font-size: 1.2rem; color: #fff; margin-bottom: 10px;">A. Report Writer</h3>
+                                <p style="font-size: 0.9rem; color: #bbb; line-height: 1.5; margin-bottom: 15px;">
+                                    AI-powered KYC report generation. Transform client data into bank-ready narratives
+                                    in seconds.
+                                </p>
+                                <div style="color: #D4AF37; font-weight: bold;">USD 29.9</div>
+                            </div>
+
+                            <!-- Module B -->
+                            <div class="module-card" onclick="toggleModule('B', this)" style="background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%); border: 1px solid #333; padding: 30px 20px; border-radius: 12px; text-align: center; cursor: pointer; position: relative; transition: all 0.3s;">
+                                <div style="position: absolute; top: 15px; left: 15px;">
+                                    <input type="checkbox" id="modB" style="accent-color: #D4AF37; transform: scale(1.2);">
+                                </div>
+                                <div class="feat-icon" style="font-size: 3rem; margin-bottom: 20px;">⚖️</div>
+                                <h3 id="modBTitle" style="font-size: 1.2rem; color: #fff; margin-bottom: 10px;">B. Success Probability</h3>
+                                <p id="modBDesc" style="font-size: 0.9rem; color: #bbb; line-height: 1.5; margin-bottom: 15px;">
+                                    Predict approval chances before submission. Analyze hard criteria against bank standards.
+                                </p>
+                                <div id="modBPrice" style="color: #D4AF37; font-weight: bold;">USD 39.9</div>
+                            </div>
+
+                            <!-- Module C -->
+                            <div class="module-card disabled" style="background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%); border: 1px solid #333; padding: 30px 20px; border-radius: 12px; text-align: center; cursor: not-allowed; position: relative; opacity: 0.5;">
+                                <div style="position: absolute; top: 15px; left: 15px;">
+                                    <input type="checkbox" id="modC" disabled style="accent-color: #D4AF37; transform: scale(1.2);">
+                                </div>
+                                <div class="feat-icon" style="font-size: 3rem; margin-bottom: 20px;">🧠</div>
+                                <h3 style="font-size: 1.2rem; color: #fff; margin-bottom: 10px;">C. Logic Audit</h3>
+                                <p style="font-size: 0.9rem; color: #bbb; line-height: 1.5; margin-bottom: 15px;">
+                                    Deep SOW consistency check. AI cross-references wealth stories against supporting documents.
+                                </p>
+                                <div style="color: #D4AF37; font-weight: bold;">Coming Soon</div>
+                            </div>
+
+                            <!-- Module D -->
+                            <div class="module-card disabled" style="background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%); border: 1px solid #333; padding: 30px 20px; border-radius: 12px; text-align: center; cursor: not-allowed; position: relative; opacity: 0.5;">
+                                <div style="position: absolute; top: 15px; left: 15px;">
+                                    <input type="checkbox" id="modD" disabled style="accent-color: #D4AF37; transform: scale(1.2);">
+                                </div>
+                                <div class="feat-icon" style="font-size: 3rem; margin-bottom: 20px;">🔥</div>
+                                <h3 style="font-size: 1.2rem; color: #fff; margin-bottom: 10px;">D. Rescue Squad</h3>
+                                <p style="font-size: 0.9rem; color: #bbb; line-height: 1.5; margin-bottom: 15px;">
+                                    Bank query response assistance. Decode rejection reasons and generate professional follow-ups.
+                                </p>
+                                <div style="color: #D4AF37; font-weight: bold;">Coming Soon</div>
+                            </div>
+                        </div>
+
+                        <div class="service-total"
+                            style="margin-top: 30px; text-align: right; font-size: 1.2rem; display: block;">Total: <span
+                                class="gold-text" id="totalPrice">USD 29.90</span></div>
+
+                        <div class="wizard-actions">
+                            <button class="action-btn secondary" onclick="goToStep(1)">Back</button>
+                            <button class="action-btn" onclick="goToStep(3)">Next: Input Data</button>
+                        </div>
+                    </div>
+                    <!-- Step 3: Profile Form (formerly Step 2) -->
+                    <div id="step3" class="wizard-step hidden">
+                        <div class="step-header">
+                            <h3 style="font-size: 1.8rem; margin-bottom: 10px; color: #fff;">Step 3: Client Intake Form
+                            </h3>
+                        </div>
+                        <p class="step-sub" style="margin-bottom: 30px; color: #888;">Complete the comprehensive client
+                            profile for AI analysis.</p>
+
+                        <div class="applicant-block" id="applicant_1">
+                            <!-- 2.1 Basic ID -->
+                            <h4 class="form-section-title" onclick="toggleBasicId()"
+                                style="cursor: pointer; color: #D4AF37; border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px; font-size: 1.1rem; display: flex; justify-content: space-between; align-items: center;">
+                                2.1 Basic Identity <span id="basicIdArrow" style="transition: transform 0.3s; transform: rotate(-90deg);">▼</span></h4>
+                        <div id="basicIdContent" class="hidden">
+                            <div class="form-grid"
+                                style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-bottom: 30px;">
+                            <div class="form-group full-width" style="grid-column: span 2;">
+                                <label style="display: block; color: #ccc; margin-bottom: 8px;">Full Name</label>
+                                <div style="display: flex; gap: 10px;">
+                                    <input type="text" id="firstName" placeholder="First Name"
+                                        style="flex: 1; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                                    <input type="text" id="middleName" placeholder="Middle Name"
+                                        style="flex: 1; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                                    <input type="text" id="lastName" placeholder="Last Name"
+                                        style="flex: 1; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                                </div>
+                            </div>
+                            <div class="form-group"><label
+                                    style="display: block; color: #ccc; margin-bottom: 8px;">Nationality</label>
+                                <input type="text" id="nationality" list="countryList" placeholder="Select or type..."
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                            </div>
+                            <div class="form-group"><label
+                                    style="display: block; color: #ccc; margin-bottom: 8px;">Country of
+                                    Residence</label>
+                                <input type="text" id="residence" list="countryList" placeholder="Select or type..."
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                            </div>
+                            <div class="form-group"><label style="display: block; color: #ccc; margin-bottom: 8px;">Year
+                                    of Birth</label>
+                                <input type="number" id="yob" list="yearList" placeholder="YYYY"
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #333; color: #fff; border-radius: 6px;">
+                            </div>
+                            <!-- Datalists for Auto-Complete -->
+                            <datalist id="countryList"></datalist>
+                            <datalist id="yearList"></datalist>
+                            <!-- New Field for Logic Mismatch Check -->
+                            <div class="form-group full-width" style="grid-column: span 2;">
+                                <label style="display: block; color: #D4AF37; margin-bottom: 8px;">Intended Initial
+                                    Deposit (USD)</label>
+                                <div class="radio-range-group" style="display: flex; gap: 20px;">
+                                    <label style="color: #bbb; cursor: pointer;"><input type="radio" name="depositRange"
+                                            value="<1M" style="accent-color: #D4AF37;"> &lt;1M</label>
+                                    <label style="color: #bbb; cursor: pointer;"><input type="radio" name="depositRange"
+                                            value="1M-5M" style="accent-color: #D4AF37;"> 1M-5M</label>
+                                    <label style="color: #bbb; cursor: pointer;"><input type="radio" name="depositRange"
+                                            value=">5M" style="accent-color: #D4AF37;"> &gt;5M</label>
+                                    <label style="color: #bbb; cursor: pointer;"><input type="radio" name="depositRange"
+                                            value=">10M" style="accent-color: #D4AF37;"> &gt;10M</label>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+
+                        <!-- 2.2 Occupation & SOW -->
+                        <h4 class="form-section-title"
+                            style="color: #D4AF37; border-bottom: 1px solid #333; padding-bottom: 10px; margin-bottom: 20px; font-size: 1.1rem;">
+                            2.2 Occupation & Source of Wealth</h4>
+
+                        <!-- Salary -->
+                        <div class="sow-section"
+                            style="margin-bottom: 20px; background: #151515; padding: 20px; border-radius: 8px; border: 1px solid #333;">
+                            <label class="checkbox-container"
+                                style="display: flex; align-items: center; gap: 10px; cursor: pointer; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                                <input type="checkbox" id="checkSalary" onchange="toggleSowSection('salary')"
+                                    style="accent-color: #D4AF37; transform: scale(1.2);">
+                                Salary / Employed
+                            </label>
+                            <div id="salaryDetails" class="hidden"
+                                style="padding-left: 28px; border-left: 2px solid #333; margin-left: 7px;">
+                                <div id="employeeContainer">
+                                    <div class="sow-item-block" id="employee_1" style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px dashed #444;">
+                                        <div class="form-grid"
+                                            style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Company Name</label>
+                                                <input type="text" name="salaryCompany"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Position</label>
+                                                <input type="text" name="salaryPosition"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Period (YYYY - YYYY)</label>
+                                                <input type="text" name="salaryPeriod" placeholder="e.g. 2018 - 2024"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Industry</label>
+                                                <select name="salaryIndustry" onchange="handleIndustryChange(this)"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                                    <option value="">Select Industry</option>
+                                                    <option value="Tech">Technology</option>
+                                                    <option value="Finance">Finance</option>
+                                                    <option value="Healthcare">Healthcare</option>
+                                                    <option value="Retail">Retail</option>
+                                                    <option value="Others">Others</option>
+                                                </select>
+                                                <input type="text" name="salaryIndustryOther" class="hidden" placeholder="Specify Industry"
+                                                    style="width: 100%; padding: 8px; margin-top: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                        </div>
+                                        <div class="form-group full-width" style="margin-top: 15px;">
+                                            <label
+                                                style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 8px;">Annual Income (USD)</label>
+                                            <select name="salaryRange" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                                <option value="">Select Range</option>
+                                                <option value="<50K">&lt;50K</option>
+                                                <option value="50K-100K">50K-100K</option>
+                                                <option value="100K-300K">100K-300K</option>
+                                                <option value="300K-500K">300K-500K</option>
+                                                <option value="500K-1M">500K-1M</option>
+                                                <option value="1M-3M">1M-3M</option>
+                                                <option value="3M-5M">3M-5M</option>
+                                                <option value=">5M">&gt;5M</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="action-btn secondary" onclick="addAdditional('employee')" style="margin-top: 5px; padding: 6px 15px; font-size: 0.9rem; background: transparent; border: 1px solid #D4AF37; color: #D4AF37; border-radius: 4px; cursor: pointer;">+ Add Additional Employment</button>
+                            </div>
+                        </div>
+
+                        <!-- Business -->
+                        <div class="sow-section"
+                            style="margin-bottom: 20px; background: #151515; padding: 20px; border-radius: 8px; border: 1px solid #333;">
+                            <label class="checkbox-container"
+                                style="display: flex; align-items: center; gap: 10px; cursor: pointer; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                                <input type="checkbox" id="checkBusiness" onchange="toggleSowSection('business')"
+                                    style="accent-color: #D4AF37; transform: scale(1.2);">
+                                Business Owner
+                            </label>
+                            <div id="businessDetails" class="hidden"
+                                style="padding-left: 28px; border-left: 2px solid #333; margin-left: 7px;">
+                                <div id="businessContainer">
+                                    <div class="sow-item-block" id="business_1" style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px dashed #444;">
+                                        <div class="form-grid"
+                                            style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Company Name & Reg Place</label>
+                                                <input type="text" name="bizCompany"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Shareholding %</label>
+                                                <input type="number" name="bizShare"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Position</label>
+                                                <input type="text" name="bizPosition"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                            <div class="form-group"><label
+                                                    style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Period (YYYY - YYYY)</label>
+                                                <input type="text" name="bizPeriod" placeholder="e.g. 2018 - 2024"
+                                                    style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                            </div>
+                                        </div>
+                                        <div class="form-group full-width" style="margin-top: 15px;">
+                                            <label
+                                                style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Nature of Business</label>
+                                            <input type="text" name="bizNature" placeholder="Brief description..."
+                                                style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                        </div>
+                                        <div class="form-group full-width" style="margin-top: 15px;">
+                                            <label
+                                                style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 8px;">Annual Turnover (USD)</label>
+                                            <select name="bizTurnover" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                                <option value="">Select Range</option>
+                                                <option value="<500K">&lt;500K</option>
+                                                <option value="500K-1M">500K-1M</option>
+                                                <option value="1M-3M">1M-3M</option>
+                                                <option value="3M-5M">3M-5M</option>
+                                                <option value="5M-10M">5M-10M</option>
+                                                <option value=">10M">&gt;10M</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="action-btn secondary" onclick="addAdditional('business')" style="margin-top: 5px; padding: 6px 15px; font-size: 0.9rem; background: transparent; border: 1px solid #D4AF37; color: #D4AF37; border-radius: 4px; cursor: pointer;">+ Add Additional Business</button>
+                            </div>
+                        </div>
+
+                        <!-- Investment -->
+                        <div class="sow-section"
+                            style="margin-bottom: 20px; background: #151515; padding: 20px; border-radius: 8px; border: 1px solid #333;">
+                            <label class="checkbox-container"
+                                style="display: flex; align-items: center; gap: 10px; cursor: pointer; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                                <input type="checkbox" id="checkInvest" onchange="toggleSowSection('invest')"
+                                    style="accent-color: #D4AF37; transform: scale(1.2);">
+                                Investor
+                            </label>
+                            <div id="investDetails" class="hidden"
+                                style="padding-left: 28px; border-left: 2px solid #333; margin-left: 7px;">
+                                <div id="investorContainer">
+                                    <div class="sow-item-block" id="investor_1" style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px dashed #444;">
+                                        <div class="form-group full-width" style="margin-bottom: 15px;">
+                                            <label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 8px;">Status</label>
+                                            <div class="radio-range-group" style="display: flex; gap: 20px;">
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio"
+                                                        name="investStatus_1" value="Sold" onchange="handleInvestStatus(this)" style="accent-color: #D4AF37;">
+                                                    Sold</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio"
+                                                        name="investStatus_1" value="Holding" onchange="handleInvestStatus(this)" style="accent-color: #D4AF37;">
+                                                    Still Holding</label>
+                                            </div>
+                                        </div>
+                                        <div class="form-group full-width" style="margin-bottom: 15px;">
+                                            <label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 8px;">Main Investment Types</label>
+                                            <div class="checkbox-group-inline" style="display: flex; gap: 20px;">
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="investType_1" value="Stocks" onchange="toggleOtherInvest(this)" style="accent-color: #D4AF37;"> Stocks/Bonds</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="investType_1" value="Property" onchange="togglePropertyDetails(this); toggleOtherInvest(this)" style="accent-color: #D4AF37;"> Property</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="investType_1" value="Crypto" onchange="toggleOtherInvest(this)" style="accent-color: #D4AF37;"> Crypto</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="investType_1" value="Other" onchange="toggleOtherInvest(this)" style="accent-color: #D4AF37;"> Other</label>
+                                            </div>
+                                            <input type="text" name="investTypeOther_1" class="hidden" placeholder="Please specify investment details and request..." style="width: 100%; margin-top: 10px; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;">
+                                        </div>
+                                        <div class="property-details hidden" style="background: rgba(212, 175, 55, 0.05); padding: 15px; border-radius: 6px; margin-bottom: 15px; border: 1px solid rgba(212, 175, 55, 0.2);">
+                                            <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                                <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.8rem; margin-bottom: 5px;">Year of Purchase</label><input type="text" name="propYear" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.8rem; margin-bottom: 5px;">Asset Location</label><input type="text" name="propLoc" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.8rem; margin-bottom: 5px;">Purchase Price (USD)</label><input type="text" name="propPurchase" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.8rem; margin-bottom: 5px;">Current Value/Sale Price (USD)</label><input type="text" name="propSale" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                            </div>
+                                        </div>
+                                        <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                            <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Estimated Value (USD)</label><input type="text" name="investValue" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                            <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Source of Capital</label><input type="text" name="investCapital" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="button" class="action-btn secondary" onclick="addAdditional('investor')" style="margin-top: 5px; padding: 6px 15px; font-size: 0.9rem; background: transparent; border: 1px solid #D4AF37; color: #D4AF37; border-radius: 4px; cursor: pointer;">+ Add Additional Investment</button>
+                            </div>
+                        </div>
+
+                        <!-- Gift & Inheritance -->
+                        <div class="sow-section"
+                            style="margin-bottom: 20px; background: #151515; padding: 20px; border-radius: 8px; border: 1px solid #333;">
+                            <label class="checkbox-container"
+                                style="display: flex; align-items: center; gap: 10px; cursor: pointer; color: #fff; font-weight: bold; margin-bottom: 15px;">
+                                <input type="checkbox" id="checkGift" onchange="toggleSowSection('gift')"
+                                    style="accent-color: #D4AF37; transform: scale(1.2);">
+                                Gift & Inheritance
+                            </label>
+                            <div id="giftDetails" class="hidden"
+                                style="padding-left: 28px; border-left: 2px solid #333; margin-left: 7px;">
+                                <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px;">
+                                    <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Relationship to Donor/Deceased</label><input type="text" name="giftRelation" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                    <div class="form-group"><label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 5px;">Amount/Value (USD)</label><input type="text" name="giftAmount" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                    <div class="form-group full-width" style="grid-column: span 2; border: 1px dashed #D4AF37; padding: 15px; border-radius: 6px; background: rgba(212, 175, 55, 0.05);">
+                                        <label style="display: block; color: #D4AF37; font-size: 0.95rem; margin-bottom: 15px;">Donor's Source of Wealth Profile</label>
+                                        <div class="form-group" style="margin-bottom: 15px;">
+                                            <label style="display: block; color: #ccc; font-size: 0.9rem; margin-bottom: 8px;">Donor's Primary Wealth Source</label>
+                                            <div class="radio-range-group" style="display: flex; gap: 20px;">
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="donorSowType_1" value="Salary" onchange="toggleDonorSow(this)" style="accent-color: #D4AF37;"> Salary / Employed</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="donorSowType_1" value="Business" onchange="toggleDonorSow(this)" style="accent-color: #D4AF37;"> Business Owner</label>
+                                                <label style="color: #bbb; cursor: pointer;"><input type="radio" name="donorSowType_1" value="Investment" onchange="toggleDonorSow(this)" style="accent-color: #D4AF37;"> Investment</label>
+                                            </div>
+                                        </div>
+
+                                        <!-- Nested Salary Fields -->
+                                        <div class="donor-sow-fields hidden" data-type="Salary" style="margin-top: 15px;">
+                                            <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Donor's Company Name</label><input type="text" name="donorSalaryCompany_1" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Donor's Position</label><input type="text" name="donorSalaryPosition_1" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Nested Business Fields -->
+                                        <div class="donor-sow-fields hidden" data-type="Business" style="margin-top: 15px;">
+                                            <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Donor's Company Name</label><input type="text" name="donorBizCompany_1" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Donor's Annual Turnover</label><input type="text" name="donorBizTurnover_1" placeholder="e.g. 5M USD" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Nested Investment Fields -->
+                                        <div class="donor-sow-fields hidden" data-type="Investment" style="margin-top: 15px;">
+                                            <div class="form-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px;">
+                                                <div class="form-group full-width" style="grid-column: span 2;"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Donor's Main Investment Vehicles</label><input type="text" name="donorInvestType_1" placeholder="e.g. Real Estate, Stocks..." style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Estimated Value</label><input type="text" name="donorInvestValue_1" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                                <div class="form-group"><label style="display: block; color: #aaa; font-size: 0.8rem; margin-bottom: 5px;">Source of Capital</label><input type="text" name="donorInvestCapital_1" style="width: 100%; padding: 8px; background: #222; border: 1px solid #444; color: #fff; border-radius: 4px;"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+
+                        <button type="button" class="action-btn secondary" onclick="addJointApplicant()" style="margin-top: 20px; padding: 10px 20px; font-size: 1rem; background: transparent; border: 1px dashed #D4AF37; color: #D4AF37; border-radius: 6px; cursor: pointer; width: 100%;">+ Add Additional Account Holder / Joint Applicant</button>
+
+                        <!-- 2.3 Wealth Story (Private Bank Only) -->
+                        <div id="wealthStorySection" class="hidden"
+                            style="margin-top: 30px; border: 1px solid #D4AF37; padding: 20px; border-radius: 8px; background: rgba(212, 175, 55, 0.05);">
+                            <h4 class="form-section-title"
+                                style="color: #D4AF37; margin-bottom: 15px; font-size: 1.1rem;">2.3 Wealth Story
+                                Accumulation (Private Bank Required)</h4>
+                            <div class="form-group" style="margin-bottom: 15px;">
+                                <label style="display: block; color: #fff; margin-bottom: 8px;">First Pot of Gold
+                                    Source</label>
+                                <textarea id="firstGold" rows="2" placeholder="e.g. 1990 toy export business..."
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #444; color: #fff; border-radius: 6px;"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label style="display: block; color: #fff; margin-bottom: 8px;">Wealth Growth
+                                    Journey</label>
+                                <textarea id="wealthGrowth" rows="3" placeholder="Describe the accumulation process..."
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #444; color: #fff; border-radius: 6px;"></textarea>
+                            </div>
+                        </div>
+
+
+                        <div class="wizard-actions"
+                            style="margin-top: 40px; display: flex; justify-content: flex-end; gap: 15px;">
+                            <button class="action-btn secondary" onclick="goToStep(2)"
+                                style="background: transparent; border: 1px solid #333; color: #ccc; padding: 12px 30px; border-radius: 6px; cursor: pointer;">Back</button>
+                            <button class="action-btn" onclick="validateStep3()"
+                                style="background: #D4AF37; color: #000; border: none; padding: 12px 30px; font-weight: bold; border-radius: 6px; cursor: pointer;">Next:
+                                Document Upload</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Smart Document Analysis (Polished) -->
+                    <div id="step4" class="wizard-step hidden">
+                        <div class="step-header">
+                            <h3 style="font-size: 1.8rem; margin-bottom: 10px; color: #fff;">Step 4: Smart Document
+                                Analysis</h3>
+                        </div>
+                        <p class="step-sub" style="margin-bottom: 40px; color: #888;">Upload required documents. AI
+                            validates authenticity & matching.</p>
+
+                        <div id="uploadRequired">
+                            <div class="doc-upload-area" onclick="document.getElementById('docInput').click()"
+                                style="border: 2px dashed #444; background: rgba(255,255,255,0.02); padding: 40px; border-radius: 12px; text-align: center; cursor: pointer; transition: all 0.3s; margin-bottom: 20px;">
+                                <div class="upload-icon" style="font-size: 3rem; margin-bottom: 15px; color: #D4AF37;">📂
+                                </div>
+                                <div class="upload-text" style="font-size: 1.2rem; color: #fff; margin-bottom: 10px;">
+                                    Intelligence Logic: <span class="gold-text">Module B Required</span>
+                                </div>
+                                <p style="font-size: 0.9rem; color: #666;">Drag & Drop or Click to Upload <br>(Passport,
+                                    Utility Bill, Proof of Funds)</p>
+                                <input type="file" id="docInput" hidden multiple onchange="handleFiles(this)">
+                            </div>
+                            
+                            <div class="form-group" style="margin-bottom: 20px;">
+                                <label style="display: block; color: #fff; margin-bottom: 8px;">Google Search Name Screening</label>
+                                <textarea id="screeningNames" rows="3" placeholder="Enter all entities/individuals to be screened..."
+                                    style="width: 100%; padding: 12px; background: #111; border: 1px solid #444; color: #fff; border-radius: 6px;"></textarea>
+                            </div>
+
+                            <div id="fileList" class="file-list" style="margin-top: 20px;"></div>
+                        </div>
+
+                        <div id="uploadNotRequired" class="hidden" style="text-align: center; padding: 40px; border: 1px solid #333; border-radius: 12px; background: rgba(255,255,255,0.02);">
+                            <div style="font-size: 3rem; margin-bottom: 15px; color: #D4AF37;">📄</div>
+                            <h4 style="color: #fff; margin-bottom: 10px;">No documents required for Report Writer.</h4>
+                            <p style="color: #888;">You have selected Plan A only. You may proceed to generate your report.</p>
+                        </div>
+
+                        <div class="wizard-actions"
+                            style="margin-top: 40px; display: flex; justify-content: flex-end; gap: 15px;">
+                            <button class="action-btn secondary" onclick="goToStep(3)"
+                                style="background: transparent; border: 1px solid #333; color: #ccc; padding: 12px 30px; border-radius: 6px; cursor: pointer;">Back</button>
+                            <button class="action-btn loading-trigger" onclick="showConfirmModal()"
+                                style="background: linear-gradient(135deg, #D4AF37 0%, #B4941F 100%); color: #000; border: none; padding: 12px 40px; font-weight: bold; border-radius: 6px; cursor: pointer; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);">
+                                Generate Result
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Result (formerly Step 4) -->
+                    <div id="step5" class="wizard-step hidden">
+                        <div class="result-loader hidden">
+                            <div class="spinner"></div>
+                            <div class="loader-text">AI is analyzing 140+ data points...</div>
+                        </div>
+
+                        <div id="resultContent" class="hidden">
+                            <!-- Executive Summary -->
+                            <div class="result-header-v2">
+                                <div class="rh-top">
+                                    <div class="rh-meta">
+                                        <p>REF: <span id="resRef">AI-2024-X99</span></p>
+                                        <p id="resDate">DATE: 2024-10-24</p>
+                                    </div>
+                                    <h1 class="premium-title">AI Intelligence Report</h1>
+                                </div>
+                                <div class="rh-main">
+                                    <div class="status-badge-container">
+                                        <div id="resStatus" class="res-status-text low">Application Ready</div>
+                                        <div id="resProb" class="res-prob-text">High probability of approval</div>
+                                    </div>
+                                    <div class="score-gauge-container" id="gaugeWrapper">
+                                        <div id="resGauge" class="score-gauge">
+                                            <span id="resScore">85</span>
+                                            <span class="score-label">RISK SCORE</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Risk Breakdown Grid -->
+                            <div class="risk-breakdown-grid">
+                                <!-- Card 1: Jurisdiction -->
+                                <div class="risk-card">
+                                    <div class="rc-icon">🌍</div>
+                                    <div class="rc-label">Jurisdiction Risk</div>
+                                    <div id="rc-country" class="rc-val low">Low</div>
+                                </div>
+                                <!-- Card 2: Industry -->
+                                <div class="risk-card">
+                                    <div class="rc-icon">🏭</div>
+                                    <div class="rc-label">Industry Risk</div>
+                                    <div id="rc-industry" class="rc-val low">Low</div>
+                                </div>
+                                <!-- Card 3: Screening -->
+                                <div class="risk-card">
+                                    <div class="rc-icon">🛡️</div>
+                                    <div class="rc-label">Sanctions / PEP</div>
+                                    <div id="rc-screening" class="rc-val low">Clean</div>
+                                </div>
+                            </div>
+
+                            <!-- Key Findings / Deductions / Inconsistencies -->
+                            <div class="deductions-container" id="inconsistencySection" style="margin-bottom: 30px;">
+                                <h3>Document Inconsistency Comments</h3>
+                                <ul id="deductionList" class="gold-bullets">
+                                    <li class="empty-state">No significant risk factors detected.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Corroboration Suggestions -->
+                            <div class="deductions-container" id="corroborationSection" style="margin-bottom: 30px; border-color: #D4AF37;">
+                                <h3 style="color: #D4AF37;">Corroborations Suggestion</h3>
+                                <p style="color: #888; font-size: 0.9rem; margin-top: -10px; margin-bottom: 15px;">Based on the selected Source of Wealth, the following corroborating evidence is suggested to ensure a right-first-time submission:</p>
+                                <ul id="corroborationList" class="gold-bullets">
+                                    <!-- JS will populate this -->
+                                </ul>
+                            </div>
+
+                            <!-- Table 1: Documents Check -->
+                            <div id="tableDocumentsWrapper" style="margin-bottom: 30px;">
+                                <h3>Table 1: Documents Check</h3>
+                                <table class="dark-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Documents</th>
+                                            <th>Comment</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Passport</td>
+                                            <td>Date Invalid</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Address proof</td>
+                                            <td>Date Invalid</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- Table 2: Google Search -->
+                            <div id="tableGoogleWrapper" style="margin-bottom: 30px;">
+                                <h3>Table 2: Google search result</h3>
+                                <table class="dark-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Hit</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Chan XX</td>
+                                            <td>Yes</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Company A</td>
+                                            <td>No</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+
+                            <!-- Final Action -->
+                            <div class="final-action-area">
+                                <button id="finalActionBtn" class="action-btn primary gold-btn"
+                                    onclick="alert('Downloading KYC Report PDF...')">Download KYC Report (PDF)</button>
+                                <button id="dlGoogleBtn" class="action-btn secondary" 
+                                    onclick="alert('Downloading Google Search Results...')">Download Google Search Results (PDF)</button>
+                                <button class="action-btn secondary" onclick="startNewCase()" style="margin-left: 10px;">Start New Case</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="confirmModal" class="overlay hidden">
+        <div class="glass-panel login-modal" style="text-align: center; max-width: 400px; padding: 30px;">
+            <h2 style="color: #D4AF37; margin-bottom: 15px; font-size: 1.5rem;">Review Selection</h2>
+            <p style="color: #ccc; font-size: 0.95rem; margin-bottom: 25px;">Please confirm your chosen modules and price before proceeding.</p>
+            <div style="background: rgba(212,175,55,0.05); border: 1px solid #D4AF37; padding: 20px; border-radius: 8px; margin-bottom: 25px; text-align: left;">
+                <p style="color: #fff; font-weight: normal; margin-bottom: 10px; font-size: 0.95rem;">Selected Plan:<br> <span id="confirmPlanName" style="color: #D4AF37; font-weight: bold; font-size: 1.1rem; display: block; margin-top: 5px;"></span></p>
+                <div style="height: 1px; background: #333; margin: 15px 0;"></div>
+                <p style="color: #fff; font-weight: normal; font-size: 0.95rem;">Total Amount:<br> <span id="confirmPlanPrice" style="color: #D4AF37; font-weight: bold; font-size: 1.2rem; display: block; margin-top: 5px;"></span></p>
+            </div>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <button class="action-btn secondary" onclick="hideConfirmModal()" style="padding: 10px 20px; flex: 1; border: 1px solid #666; color: #ccc;">Cancel</button>
+                <button class="action-btn gold-btn" onclick="executeProceed()" style="padding: 10px 20px; flex: 1.5; background: #D4AF37; color: #000; font-weight: bold;">Confirm & Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <!-- Confirmation Modal -->
+    <div id="confirmModal" class="auth-v28-overlay">
+        <div class="auth-v28-card" style="max-width: 420px;">
+            <h2 style="color: #D4AF37; margin-bottom: 10px; font-size: 1.5rem; font-family: var(--font-head);">Review Selection</h2>
+            <p style="color: #888; font-size: 0.9rem; margin-bottom: 25px;">Please confirm your chosen modules and price before proceeding.</p>
+            <div style="background: rgba(212,175,55,0.05); border: 1px solid #D4AF37; padding: 20px; border-radius: 8px; margin-bottom: 25px; text-align: left;">
+                <p style="color: #aaa; font-size: 0.85rem; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px;">Selected Plan</p>
+                <span id="confirmPlanName" style="color: #fff; font-weight: bold; font-size: 1.05rem; display: block; margin-bottom: 15px;"></span>
+                <div style="height: 1px; background: #333; margin-bottom: 15px;"></div>
+                <p style="color: #aaa; font-size: 0.85rem; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px;">Total Amount</p>
+                <span id="confirmPlanPrice" style="color: #D4AF37; font-weight: bold; font-size: 1.5rem; display: block;"></span>
+            </div>
+            <div style="display: flex; gap: 12px;">
+                <button onclick="hideConfirmModal()" style="flex: 1; padding: 12px; background: transparent; border: 1px solid #444; color: #ccc; border-radius: 8px; cursor: pointer; font-size: 0.95rem;">Cancel</button>
+                <button onclick="executeProceed()" style="flex: 1.5; padding: 12px; background: #D4AF37; border: none; color: #000; border-radius: 8px; cursor: pointer; font-size: 0.95rem; font-weight: 700;">Confirm &amp; Proceed &#10003;</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/script.js"></script>
+    <!-- Demo HTML Removed -->
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="awardGold4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="80" fill="url(#awardGold4)"/>
+  <circle cx="100" cy="100" r="65" fill="#ffffff" opacity="0.9"/>
+  <circle cx="100" cy="100" r="50" fill="url(#awardGold4)"/>
+  <text x="100" y="110" font-family="Arial" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <path d="M 100,20 L 110,60 L 150,60 L 120,85 L 130,125 L 100,100 L 70,125 L 80,85 L 50,60 L 90,60 Z" fill="#ffffff" opacity="0.3"/>
+</svg>

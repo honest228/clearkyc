@@ -1,0 +1,216 @@
+
+/* =========================================
+   V28: AUTH MODAL REDESIGN (LOVART STYLE)
+   ========================================= */
+
+.auth-v28-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+.auth-v28-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.auth-v28-card {
+    background: #0a0a0a;
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Close Button */
+.auth-v28-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: #666;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.auth-v28-close:hover { color: #fff; }
+
+/* Header */
+.auth-v28-brand {
+    font-family: var(--font-head);
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 10px;
+}
+.auth-v28-subtitle {
+    color: #888;
+    font-size: 0.95rem;
+    margin-bottom: 30px;
+}
+
+/* Social Stack */
+.auth-social-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.btn-social-v28 {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #fff; /* High Contrast per reference */
+    color: #000;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-social-v28.dark {
+    background: #1a1a1a;
+    color: #fff;
+    border-color: #333;
+}
+
+.btn-social-v28:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Divider */
+.auth-divider-v28 {
+    position: relative;
+    text-align: center;
+    margin: 25px 0;
+}
+.auth-divider-v28::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: #333;
+    z-index: 0;
+}
+.auth-divider-v28 span {
+    background: #0a0a0a;
+    padding: 0 15px;
+    color: #666;
+    font-size: 0.85rem;
+    position: relative;
+    z-index: 1;
+}
+
+/* Form Fields */
+.auth-input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+.auth-input-v28 {
+    width: 100%;
+    padding: 14px;
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+.auth-input-v28:focus {
+    border-color: var(--gold);
+    outline: none;
+}
+
+/* Verifying Widget */
+.verify-widget {
+    background: #111;
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.verify-loading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #bbb;
+    font-size: 0.9rem;
+}
+.verify-dots {
+    display: flex;
+    gap: 4px;
+}
+.v-dot {
+    width: 6px;
+    height: 6px;
+    background: #00C853;
+    border-radius: 50%;
+    animation: vPulse 1.4s infinite ease-in-out both;
+}
+.v-dot:nth-child(1) { animation-delay: -0.32s; }
+.v-dot:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes vPulse { 0%, 80%, 100% { transform: scale(0); } 40% { transform: scale(1); } }
+
+.verify-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+.verify-brand span { font-size: 0.6rem; color: #666; }
+.verify-brand strong { font-size: 0.7rem; color: #888; }
+
+/* Submit Button */
+.btn-submit-v28 {
+    width: 100%;
+    padding: 14px;
+    background: var(--gold);
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.btn-submit-v28:hover {
+    background: #f4c430;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.auth-footer-v28 {
+    margin-top: 20px;
+    font-size: 0.75rem;
+    color: #666;
+    line-height: 1.5;
+}
+.auth-footer-v28 a { color: #888; text-decoration: underline; }
